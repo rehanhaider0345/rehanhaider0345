@@ -5,7 +5,7 @@
 <a href="https://rehanhaider.netlify.app/#about"><img src="./assets/v5/skills.svg" width="100%" alt="Toolkit"/></a><br/>
 <a href="https://rehanhaider.netlify.app/#projects"><img src="./assets/v5/h-work.svg" width="100%" alt="Selected work"/></a><br/>
 <a href="https://notesphere-plum.vercel.app/"><img src="./assets/v5/p-notesphere.svg" width="50%" alt="NoteSphere (live)"/></a><a href="https://civic-rag-chatbot.vercel.app/"><img src="./assets/v5/p-civic-live.svg" width="50%" alt="Civic RAG Chatbot (live)"/></a><br/>
-<a href="https://nestguard-dusky.vercel.app/"><img src="./assets/v5/p-nestguard-live.svg" width="50%" alt="NestGuard AI (live)"/></a><a href="https://core-climate-website.vercel.app/"><img src="./assets/v5/p-core.svg" width="50%" alt="CORE Climate Website (live)"/></a><br/>
+<a href="https://nestguard-dusky.vercel.app/"><img src="./assets/v5/p-nestguard-live.svg" width="50%" alt="NestGuard AI (live)"/></a><a href="https://core-ajk.vercel.app/"><img src="./assets/v5/p-core.svg" width="50%" alt="CORE Climate Website (live)"/></a><br/>
 <a href="https://rehanhaider.netlify.app/#projects"><img src="./assets/v5/p-powerbi.svg" width="50%" alt="Sales Dashboard"/></a><a href="https://github.com/rehanhaider0345/Multiple-Gaming-System"><img src="./assets/v5/p-gaming.svg" width="50%" alt="Multi Gaming System"/></a><br/>
 <a href="https://github.com/rehanhaider0345/Instagram-Clone"><img src="./assets/v5/p-instagram.svg" width="50%" alt="Instagram Clone"/></a><a href="https://rehanhaider.netlify.app/"><img src="./assets/v5/p-portfolio.svg" width="50%" alt="Portfolio Website"/></a><br/>
 <a href="https://github.com/rehanhaider0345/?tab=repositories"><img src="./assets/v5/h-repos.svg" width="100%" alt="Repositories"/></a><br/>
